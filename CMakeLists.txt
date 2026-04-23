@@ -35,17 +35,6 @@ cet_set_compiler_flags(DIAGS CAUTIOUS
 
 cet_report_compiler_flags()
 
-# these are minimum required versions, not the actual product versions
-find_ups_product( art v1_08_00 )
-find_ups_product(art_root_io)
-
-
-
-# macros for dictionary and simple_plugin
-include(ArtDictionary)
-include(ArtMake)
-include(BuildPlugins)
-
 # ADD SOURCE CODE SUBDIRECTORIES HERE
 
 # subdirectory for test code
